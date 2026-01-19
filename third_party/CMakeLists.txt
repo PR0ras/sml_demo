@@ -1,0 +1,6 @@
+add_subdirectory(GSL)
+add_subdirectory(fmt)
+add_subdirectory(json)
+add_subdirectory(magic_enum)
+add_subdirectory(sml)
+add_subdirectory(spdlog)

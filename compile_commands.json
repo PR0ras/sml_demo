@@ -1,0 +1,68 @@
+[
+{
+  "directory": "/home/proras/mycode/sml_demo/build/ninja-release",
+  "command": "/usr/bin/c++ -DSPDLOG_COMPILED_LIB -I/home/proras/mycode/sml_demo/include -I/home/proras/mycode/sml_demo/third_party/sml/include -I/home/proras/mycode/sml_demo/third_party/fmt/include -I/home/proras/mycode/sml_demo/third_party/json/include -I/home/proras/mycode/sml_demo/third_party/magic_enum/include -I/home/proras/mycode/sml_demo/third_party/spdlog/include -isystem /home/proras/mycode/sml_demo/third_party/GSL/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/sml_demo.dir/src/commom/Logger.cc.o -c /home/proras/mycode/sml_demo/src/commom/Logger.cc",
+  "file": "/home/proras/mycode/sml_demo/src/commom/Logger.cc",
+  "output": "/home/proras/mycode/sml_demo/build/ninja-release/CMakeFiles/sml_demo.dir/src/commom/Logger.cc.o"
+},
+{
+  "directory": "/home/proras/mycode/sml_demo/build/ninja-release",
+  "command": "/usr/bin/c++ -DSPDLOG_COMPILED_LIB -I/home/proras/mycode/sml_demo/include -I/home/proras/mycode/sml_demo/third_party/sml/include -I/home/proras/mycode/sml_demo/third_party/fmt/include -I/home/proras/mycode/sml_demo/third_party/json/include -I/home/proras/mycode/sml_demo/third_party/magic_enum/include -I/home/proras/mycode/sml_demo/third_party/spdlog/include -isystem /home/proras/mycode/sml_demo/third_party/GSL/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/sml_demo.dir/src/main.cc.o -c /home/proras/mycode/sml_demo/src/main.cc",
+  "file": "/home/proras/mycode/sml_demo/src/main.cc",
+  "output": "/home/proras/mycode/sml_demo/build/ninja-release/CMakeFiles/sml_demo.dir/src/main.cc.o"
+},
+{
+  "directory": "/home/proras/mycode/sml_demo/build/ninja-release",
+  "command": "/usr/bin/c++ -I/home/proras/mycode/sml_demo/third_party/fmt/include -O3 -DNDEBUG -o third_party/fmt/CMakeFiles/fmt.dir/src/format.cc.o -c /home/proras/mycode/sml_demo/third_party/fmt/src/format.cc",
+  "file": "/home/proras/mycode/sml_demo/third_party/fmt/src/format.cc",
+  "output": "/home/proras/mycode/sml_demo/build/ninja-release/third_party/fmt/CMakeFiles/fmt.dir/src/format.cc.o"
+},
+{
+  "directory": "/home/proras/mycode/sml_demo/build/ninja-release",
+  "command": "/usr/bin/c++ -I/home/proras/mycode/sml_demo/third_party/fmt/include -O3 -DNDEBUG -o third_party/fmt/CMakeFiles/fmt.dir/src/os.cc.o -c /home/proras/mycode/sml_demo/third_party/fmt/src/os.cc",
+  "file": "/home/proras/mycode/sml_demo/third_party/fmt/src/os.cc",
+  "output": "/home/proras/mycode/sml_demo/build/ninja-release/third_party/fmt/CMakeFiles/fmt.dir/src/os.cc.o"
+},
+{
+  "directory": "/home/proras/mycode/sml_demo/build/ninja-release",
+  "command": "/usr/bin/c++ -DSPDLOG_COMPILED_LIB -DSPDLOG_FWRITE_UNLOCKED -I/home/proras/mycode/sml_demo/third_party/spdlog/include -O3 -DNDEBUG -std=c++17 -o third_party/spdlog/CMakeFiles/spdlog.dir/src/spdlog.cpp.o -c /home/proras/mycode/sml_demo/third_party/spdlog/src/spdlog.cpp",
+  "file": "/home/proras/mycode/sml_demo/third_party/spdlog/src/spdlog.cpp",
+  "output": "/home/proras/mycode/sml_demo/build/ninja-release/third_party/spdlog/CMakeFiles/spdlog.dir/src/spdlog.cpp.o"
+},
+{
+  "directory": "/home/proras/mycode/sml_demo/build/ninja-release",
+  "command": "/usr/bin/c++ -DSPDLOG_COMPILED_LIB -DSPDLOG_FWRITE_UNLOCKED -I/home/proras/mycode/sml_demo/third_party/spdlog/include -O3 -DNDEBUG -std=c++17 -o third_party/spdlog/CMakeFiles/spdlog.dir/src/stdout_sinks.cpp.o -c /home/proras/mycode/sml_demo/third_party/spdlog/src/stdout_sinks.cpp",
+  "file": "/home/proras/mycode/sml_demo/third_party/spdlog/src/stdout_sinks.cpp",
+  "output": "/home/proras/mycode/sml_demo/build/ninja-release/third_party/spdlog/CMakeFiles/spdlog.dir/src/stdout_sinks.cpp.o"
+},
+{
+  "directory": "/home/proras/mycode/sml_demo/build/ninja-release",
+  "command": "/usr/bin/c++ -DSPDLOG_COMPILED_LIB -DSPDLOG_FWRITE_UNLOCKED -I/home/proras/mycode/sml_demo/third_party/spdlog/include -O3 -DNDEBUG -std=c++17 -o third_party/spdlog/CMakeFiles/spdlog.dir/src/color_sinks.cpp.o -c /home/proras/mycode/sml_demo/third_party/spdlog/src/color_sinks.cpp",
+  "file": "/home/proras/mycode/sml_demo/third_party/spdlog/src/color_sinks.cpp",
+  "output": "/home/proras/mycode/sml_demo/build/ninja-release/third_party/spdlog/CMakeFiles/spdlog.dir/src/color_sinks.cpp.o"
+},
+{
+  "directory": "/home/proras/mycode/sml_demo/build/ninja-release",
+  "command": "/usr/bin/c++ -DSPDLOG_COMPILED_LIB -DSPDLOG_FWRITE_UNLOCKED -I/home/proras/mycode/sml_demo/third_party/spdlog/include -O3 -DNDEBUG -std=c++17 -o third_party/spdlog/CMakeFiles/spdlog.dir/src/file_sinks.cpp.o -c /home/proras/mycode/sml_demo/third_party/spdlog/src/file_sinks.cpp",
+  "file": "/home/proras/mycode/sml_demo/third_party/spdlog/src/file_sinks.cpp",
+  "output": "/home/proras/mycode/sml_demo/build/ninja-release/third_party/spdlog/CMakeFiles/spdlog.dir/src/file_sinks.cpp.o"
+},
+{
+  "directory": "/home/proras/mycode/sml_demo/build/ninja-release",
+  "command": "/usr/bin/c++ -DSPDLOG_COMPILED_LIB -DSPDLOG_FWRITE_UNLOCKED -I/home/proras/mycode/sml_demo/third_party/spdlog/include -O3 -DNDEBUG -std=c++17 -o third_party/spdlog/CMakeFiles/spdlog.dir/src/async.cpp.o -c /home/proras/mycode/sml_demo/third_party/spdlog/src/async.cpp",
+  "file": "/home/proras/mycode/sml_demo/third_party/spdlog/src/async.cpp",
+  "output": "/home/proras/mycode/sml_demo/build/ninja-release/third_party/spdlog/CMakeFiles/spdlog.dir/src/async.cpp.o"
+},
+{
+  "directory": "/home/proras/mycode/sml_demo/build/ninja-release",
+  "command": "/usr/bin/c++ -DSPDLOG_COMPILED_LIB -DSPDLOG_FWRITE_UNLOCKED -I/home/proras/mycode/sml_demo/third_party/spdlog/include -O3 -DNDEBUG -std=c++17 -o third_party/spdlog/CMakeFiles/spdlog.dir/src/cfg.cpp.o -c /home/proras/mycode/sml_demo/third_party/spdlog/src/cfg.cpp",
+  "file": "/home/proras/mycode/sml_demo/third_party/spdlog/src/cfg.cpp",
+  "output": "/home/proras/mycode/sml_demo/build/ninja-release/third_party/spdlog/CMakeFiles/spdlog.dir/src/cfg.cpp.o"
+},
+{
+  "directory": "/home/proras/mycode/sml_demo/build/ninja-release",
+  "command": "/usr/bin/c++ -DSPDLOG_COMPILED_LIB -DSPDLOG_FWRITE_UNLOCKED -I/home/proras/mycode/sml_demo/third_party/spdlog/include -O3 -DNDEBUG -std=c++17 -o third_party/spdlog/CMakeFiles/spdlog.dir/src/bundled_fmtlib_format.cpp.o -c /home/proras/mycode/sml_demo/third_party/spdlog/src/bundled_fmtlib_format.cpp",
+  "file": "/home/proras/mycode/sml_demo/third_party/spdlog/src/bundled_fmtlib_format.cpp",
+  "output": "/home/proras/mycode/sml_demo/build/ninja-release/third_party/spdlog/CMakeFiles/spdlog.dir/src/bundled_fmtlib_format.cpp.o"
+}
+]
